@@ -44,7 +44,7 @@ CONFIG_DIR_NAME = "yandex-music-downloader"
 CONFIG_FILE_NAME = "gui.json"
 
 GUI_VERSION = "1.1.0"
-GUI_AUTHOR  = "atyonekilla"
+GUI_AUTHOR  = "daniilnovoseletskiy"
 CLI_AUTHOR  = "llistochek"
 
 QUALITY_OPTIONS = [
