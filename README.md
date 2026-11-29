@@ -31,10 +31,13 @@
 
 ### 1) Установка
 
+Если GNU/Linux:
+
 ```bash
 (установите pip или pipx)
 python -m pip install -e . или если arch-подобные  python -m pipx install -e .
 ```
+Если Windows:
 
 ```bash
 Скачиваем релиз для / Windows
