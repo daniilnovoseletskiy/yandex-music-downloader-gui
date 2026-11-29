@@ -32,12 +32,17 @@
 ### 1) Установка
 
 ```bash
-Скачиваем релиз для GNU/Linux / Windows
+(установите pip или pipx)
+python -m pip install -e . или если arch-подобные  python -m pipx install -e .
+```
+
+```bash
+Скачиваем релиз для / Windows
 ```
 ### 2) Запуск GUI
 
 ```bash
-./yandex-music-downloader-gui или запуск .exe для Windows
+yandex-music-downloader-gui или запуск .exe для Windows
 ```
 ### 3) 5 шагов в интерфейсе
 
@@ -103,14 +108,7 @@ https://ym.marshal.dev/token/#implicit-oauth
 
 ## 🛠️ Сборка `.exe` локально
 
-```bash
-py -3.14 -m pip install pyinstaller
-py -3.14 -m PyInstaller --onefile --noconsole --clean --name ymd-gui --collect-all yandex_music ymd/gui.py
-```
 
-Результат: `dist/ymd-gui.exe`
-
----
 
 
 ## ⚠️ Важно
