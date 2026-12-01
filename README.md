@@ -109,9 +109,6 @@ https://ym.marshal.dev/token/#implicit-oauth
 
 ---
 
-## 🛠️ Сборка `.exe` локально
-
-
 
 
 ## ⚠️ Важно
