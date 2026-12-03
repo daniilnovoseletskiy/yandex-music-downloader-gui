@@ -40,7 +40,7 @@ python -m pip install -e . или если arch-подобные  python -m pipx
 Если Windows:
 
 ```bash
-Скачиваем релиз для / Windows
+Скачиваем релиз для  Windows (Временные неполадки)
 ```
 ### 2) Запуск GUI
 
